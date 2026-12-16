@@ -1,0 +1,9 @@
+Windows Registry Editor Version 5.00
+
+; Restore Windows default TDR timeout and re-enable Multi-Plane Overlay (MPO).
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\GraphicsDrivers]
+"TdrDelay"=-
+"TdrDdiDelay"=-
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\Dwm]
+"OverlayTestMode"=-

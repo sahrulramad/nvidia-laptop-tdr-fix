@@ -1,0 +1,7 @@
+# Ignore local telemetry logs, crash dumps, and backups
+*.log
+*.csv
+*.hml
+*.dmp
+*.mdmp
+*.bak
